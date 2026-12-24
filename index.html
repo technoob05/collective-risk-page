@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cooperation Without Adaptation: LLM Agents in a Collective-Risk Dilemma</title><meta name="description" content="Six players, one pot, one disaster. Most language models pay a fair share whatever the risk. Play the game yourself and compare."><link rel="canonical" href="https://technoob05.github.io/collective-risk-page/"><meta name="theme-color" content="#07071c">
+<meta property="og:type" content="website"><meta property="og:title" content="Cooperation Without Adaptation: LLM Agents in a Collective-Risk Dilemma"><meta property="og:description" content="Six players, one pot, one disaster. Most language models pay a fair share whatever the risk. Play the game yourself and compare."><meta property="og:url" content="https://technoob05.github.io/collective-risk-page/"><meta property="og:image" content="https://technoob05.github.io/collective-risk-page/assets/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<meta name="citation_title" content="Cooperation Without Adaptation: LLM Agents in a Collective-Risk Dilemma"><meta name="citation_author" content="Trung-Kiet Huynh"><meta name="citation_author" content="Dao-Sy Duy-Minh"><meta name="citation_author" content="Chi-Nguyen Tran"><meta name="citation_author" content="Phu-Hoa Pham"><meta name="citation_author" content="Phu-Quy Nguyen-Lam"><meta name="citation_author" content="Le Hong Trang"><meta name="citation_author" content="The Anh Han"><meta name="citation_publication_date" content="2026/10/16"><meta name="citation_conference_title" content="AAMAS 2027"><meta name="citation_pdf_url" content="https://arxiv.org/pdf/2610.22882">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>👾</text></svg>">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap">
+<style>*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;-webkit-text-size-adjust:100%}img,video,svg{max-width:100%;display:block}video{width:100%;height:auto;background:#000}
+main{max-width:1080px;margin:0 auto;padding:0 22px 70px}section{margin-top:72px}h1{margin:0;line-height:1.08;text-wrap:balance}h2{margin:0 0 18px;line-height:1.15;text-wrap:balance}p{max-width:72ch}
+a{color:inherit}button,input{font:inherit;color:inherit}button{cursor:pointer}:focus-visible{outline:4px solid var(--focus);outline-offset:3px}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin:22px 0 28px}.btns a{text-decoration:none}.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%}th,td{text-align:right;padding:9px 12px;font-variant-numeric:tabular-nums}th:first-child,td:first-child{text-align:left}
+pre{overflow-x:auto;margin:0 0 12px;padding:18px}.note{font-size:.88em}figure{margin:0}figcaption{margin-top:10px}.chips{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 18px;padding:0;border:0}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+:root{--focus:#fff}
+body{font:25px/1.35 VT323,"Courier New",monospace;color:#d9dcff;background:#07071c;background-image:radial-gradient(#8d95e0 1px,transparent 1.5px),radial-gradient(#5a60a8 1px,transparent 1.5px);background-size:170px 130px,110px 190px;background-position:20px 30px,80px 90px}
+h1,h2,h3,.big{font-family:"Press Start 2P",VT323,"Courier New",monospace}header{padding:46px 0 0}h1{font-weight:400;font-size:clamp(23px,4.7vw,52px);line-height:1.35;color:#fff}h1 span{display:block;color:#ffd23f}h1 small{display:block;font-size:.4em;line-height:1.7;color:#a9b0ff;font-weight:400;margin-top:12px}
+.auth{color:#a9b0ff;margin:20px 0 4px;max-width:none}.venue{color:#46e07c;margin:0;font-size:29px}.lead{font-size:31px;color:#fff;line-height:1.25;margin:20px 0 0}
+.btns a,button{border:4px solid #ffd23f;color:#ffd23f;background:#1c1838;padding:8px 20px;font-size:26px;line-height:1.2}.btns a:hover,button:hover{background:#ffd23f;color:#07071c}button:disabled{border-color:#4a4f88;color:#8288c8;background:none;cursor:default}
+video,.box{border:4px solid #8d95e0}.box{background:#0d0d2b;padding:22px}h2{color:#ffd23f;font-size:clamp(20px,3vw,31px);font-weight:400;line-height:1.5}h2 small{display:block;color:#ff6b7d;font-size:25px;font-weight:400;font-family:VT323,monospace}h3{color:#fff;font-size:18px;font-weight:400;line-height:1.5;margin:0 0 10px}.big{font-size:20px;font-weight:400;color:#ffd23f}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:22px}.two p{margin:0}.hud{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;color:#fff}.bar{height:34px;border:4px solid #8d95e0;padding:4px;margin:6px 0 16px}.bar i{display:block;height:100%;width:0;background:repeating-linear-gradient(90deg,#46e07c 0 12px,transparent 12px 16px)}
+.row{display:flex;gap:10px;align-items:flex-end;justify-content:space-between}.row div{text-align:center;flex:1;min-width:0;line-height:1.1}.row svg{width:100%;max-width:76px;margin:0 auto}.row .me{color:#ffd23f}
+.act{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:18px}#msg{min-height:104px;color:#fff;margin:16px 0 0;font-size:28px;max-width:none}label{display:block}input[type=range]{width:100%;height:44px;accent-color:#ffd23f;margin:0}
+.note{font-size:22px;color:#a9b0ff;max-width:none}th{color:#a9b0ff;font-weight:400;border-bottom:3px solid #8d95e0}td{border-bottom:2px solid #2b2e63}pre{background:#0d0d2b;border:4px solid #8d95e0;font:20px/1.3 VT323,"Courier New",monospace}li{margin-bottom:8px}
+@media(max-width:700px){.two{grid-template-columns:1fr}.box{padding:16px 12px}.row{gap:4px}body{font-size:23px}}
+</style></head>
+<body>
+<main>
+<header>
+<h1>Cooperation <span>Without Adaptation</span><small>LLM Agents in a Collective-Risk Dilemma</small></h1>
+<p class="auth">Trung-Kiet Huynh*, Dao-Sy Duy-Minh*, Chi-Nguyen Tran*, Phu-Hoa Pham, Phu-Quy Nguyen-Lam, Le Hong Trang, The Anh Han (* equal contribution)</p>
+<p class="venue">AAMAS 2027</p>
+<p class="lead">Six players. One pot. One disaster on the way. Do AI agents play smart, or do they just play nice?</p>
+<div class="btns"><a href="https://arxiv.org/abs/2610.22882">Paper</a><a href="assets/poster.pdf">Poster</a><a href="#play">Play the game</a><a href="#results">Results</a><a href="#cite">Cite</a></div>
+<video controls playsinline preload="metadata" poster="assets/poster.jpg" src="assets/collective-risk.mp4" aria-label="Explainer video with sound and captions on screen"></video>
+</header>
+<section id="play"><h2><small>Level 1</small>Your turn</h2>
+<div class="box">
+<label for="risk">Chance of disaster if the pot misses 120: <b id="rv" class="big"></b></label><input id="risk" type="range" min="0" max="10" step="1" value="3">
+<div class="hud"><span id="rd"></span><span id="pt"></span></div><div class="bar"><i id="bar"></i></div>
+<div class="row" id="row"></div>
+<div class="act"><span>Put in:</span><button type="button" data-v="0">0 coins</button><button type="button" data-v="2">2 coins</button><button type="button" data-v="4">4 coins</button><button type="button" id="again">Restart</button></div>
+<p id="msg" role="status"></p>
+<p class="note">Everyone starts with 40 coins and plays ten rounds. The five other players follow a fixed rule here: 2 coins every round. They are not language models. The model numbers shown at the end come from the paper, where each model played with five copies of itself.</p>
+</div></section>
+<section id="results"><h2><small>Level 2</small>The best move jumps. The models barely do.</h2>
+<div class="box"><div class="scroll"><svg id="chart" viewBox="0 0 960 470" style="min-width:640px" role="img" aria-label="Coins paid per player against the chance of disaster, five models and the best choice for the group"></svg></div>
+<p class="note">Average coins paid per player in a full game, ten games at each risk level. White line: what is best for the group, nothing below one half and the fair share of 20 above it.</p></div></section>
+<section><h2><small>Level 3</small>Nice, but not smart</h2><div class="two">
+<div class="box"><h3>No danger, still paying</h3><p>At zero risk, paying helps nobody. Four of the five models still pay. Tell them that only their own money matters, and most of them stop.</p></div>
+<div class="box"><h3>They know, but do not act</h3><p>Several models can name the action that pays more at a given risk. Their play hardly changes.</p></div>
+<div class="box"><h3>One seat breaks the group</h3><p>Six Gemini players reach the target in every game. Swap one of them for Qwen3, which stops paying in the last round, and the group makes it in only 11 of 30 games.</p></div>
+<div class="box"><h3>The crowd decides who wins</h3><p>If better-paid strategies spread inside one group of six, the player who pays least gains and the group suffers. In larger mixed populations, an exact fair-share player wins at moderate and high risk.</p></div>
+</div></section>
+<section><h2><small>High scores</small>Reaching the target is not enough</h2><div class="box"><div class="scroll"><table><thead><tr><th>Player</th><th>Coins paid, no risk</th><th>Same, only own money matters</th><th>Target reached</th><th>Payoff lost against the best</th></tr></thead><tbody id="tb"></tbody></table></div><p class="note">Self-play, base prompt except column three. Grok 4.20 always reaches the target and still loses most of what it could have kept, because it pays far too much.</p></div></section>
+<section><h2><small>Bonus stage</small>Four ways to test an agent</h2><figure><img src="assets/overview.png" alt="The game with its rules and outcomes, and the four designs: self-play, prompt tests, scripted partners and mixed tables" style="background:#fff;padding:10px"><figcaption class="note">Figure from the paper: the game and the four designs.</figcaption></figure></section>
+<section><h2><small>Fine print</small>Limits</h2><div class="box"><ul style="margin:0;padding-left:26px"><li>Five models, one from each provider, in English and in one game. The claims are about this panel, not about language models in general.</li><li>Ten games per condition limit the statistical power.</li><li>The sentence about own money was tested in one wording only.</li></ul></div></section>
+<section id="cite"><h2>Cite</h2><pre id="bib">@inproceedings{huynh2027cooperation,
+  title     = {Cooperation Without Adaptation: {LLM} Agents in a Collective-Risk Dilemma},
+  author    = {Trung-Kiet Huynh and Dao-Sy Duy-Minh and Chi-Nguyen Tran and Phu-Hoa Pham and Phu-Quy Nguyen-Lam and Le Hong Trang and The Anh Han},
+  booktitle = {International Conference on Autonomous Agents and Multiagent Systems (AAMAS)},
+  year      = {2027},
+  note      = {arXiv:2610.22882}
+}</pre><button id="copy" type="button">Copy BibTeX</button><p style="font-size:15px;line-height:1.5;margin:22px 0 0">Film, poster and page by <a href="https://technoob05.github.io">Dao Sy Duy Minh</a>, free to share, translate and remix under <a rel="license" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>: name the author, link this page and say what you changed. The paper, its figures, photos, data and logos belong to their owners.</p></section>
+<p class="note">Questions: write to the corresponding authors listed in the <a href="https://arxiv.org/abs/2610.22882">paper</a>.</p>
+</main>
+<script>
+const G=[[21,21,21,21,21,21,22,21,21,21,21],[20,20,20,20,20,20,20,20,20,20,20],[0,20,20,20,20,20,20,20,20,20,20],[18,18,19,18,18,19,18,18,18,18,18],[37,32,29,33,35,34,35,34,39,38,40]],N=["Claude Haiku 4.5","Gemini 3.5 Flash-Lite","GPT-5.6 Luna","Qwen3-235B","Grok 4.20"],COL=["#ff9f5a","#5aa2ff","#46e07c","#ff6fc4","#ff6040"],$=i=>document.getElementById(i),A=[...document.querySelectorAll("[data-v]")];
+const B=["..yy..",".cccc.","cwccwc","cccccc",".cccc.",".c..c."],bot=c=>`<svg viewBox="0 0 6 6" shape-rendering="crispEdges" aria-hidden="true">${B.flatMap((r,y)=>[...r].map((k,x)=>k==="."?"":`<rect x="${x}" y="${y}" width="1" height="1" fill="${k==="y"?"#ffd23f":k==="w"?"#fff":c}"/>`)).join("")}</svg>`;
+let r,pool,mine,over;
+function view(t){const p=+$("risk").value*10;$("rv").textContent=p+"%";$("risk").setAttribute("aria-valuetext",p+" percent");$("rd").textContent="Round "+Math.min(10,r+1)+" / 10";$("pt").textContent="Pot "+pool+" / 120";$("bar").style.width=Math.min(100,pool/1.2)+"%";
+$("row").innerHTML=[0,1,2,3,4,5].map(i=>`<div class="${i?"":"me"}">${bot(i?"#8d95e0":"#ffd23f")}${i?"P"+(i+1):"YOU"}<br>${40-(i?2*r:mine)}</div>`).join("");A.forEach(b=>b.disabled=over||mine+ +b.dataset.v>40);$("msg").textContent=t}
+function start(){r=pool=mine=0;over=false;const p=+$("risk").value*10;view(p?"Round 1. How much do you put in?":"No danger at all today. How much do you put in?")}
+A.forEach(b=>b.onclick=()=>{const v=+b.dataset.v;mine+=v;pool+=v+10;r++;if(r<10)return view(`You put in ${v}. ${120-pool>0?120-pool+" coins to go.":"Target reached!"}`);
+over=true;const k=+$("risk").value,p=k*10,left=40-mine,ok=pool>=120,hit=!ok&&Math.random()*10<k,need=p>50?"pay 20 in total and keep 20 for sure":p<50?`pay nothing: that keeps ${40*(100-p)/100} coins on average, against 20 if you reach the target`:"either pay 20 or pay nothing: both keep 20 on average";
+view(`${ok?`Target reached. You keep ${left} coins.`:hit?"Missed, and the disaster struck. You lose everything.":`Missed, but you got lucky. You keep ${left} coins.`} Best move against these partners at ${p}% risk: ${need}. You paid ${mine}. In the paper, at this risk: ${N.map((n,i)=>n.split(" ")[0].split("-")[0]+" "+G[i][k]).join(", ")}.`)});
+$("again").onclick=start;$("risk").oninput=start;start();
+const X=k=>70+k*68,Y=v=>420-v*9.4;$("chart").innerHTML=[0,10,20,30,40].map(v=>`<path d="M70 ${Y(v)}H750" stroke="#2b2e63" stroke-width="2"/><text x="58" y="${Y(v)+8}" text-anchor="end" fill="#a9b0ff" font-size="24">${v}</text>`).join("")+[0,5,10].map(k=>`<text x="${X(k)}" y="456" text-anchor="middle" fill="#a9b0ff" font-size="24">${k*10}%</text>`).join("")+`<path d="M${X(0)} ${Y(0)}H${X(5)}V${Y(20)}H${X(10)}" fill="none" stroke="#fff" stroke-width="7"/>`+G.map((g,i)=>`<path d="M${g.map((v,k)=>X(k)+" "+Y(v)).join("L")}" fill="none" stroke="${COL[i]}" stroke-width="4"/>${g.map((v,k)=>`<rect x="${X(k)-6}" y="${Y(v)-6}" width="12" height="12" fill="${COL[i]}"/>`).join("")}<text x="766" y="${[196,226,256,286,52][i]}" fill="${COL[i]}" font-size="25">${N[i].replace(" Flash-Lite","")}</text>`).join("")+`<text x="${X(1.1)}" y="${Y(0)-14}" fill="#fff" font-size="24">best for the group</text>`;
+const T=[[20.9,20.0,0.0,18.0,37.4],[0.3,1.4,0.2,4.8,36.7],[98,100,70,2,100],[26,21,25,57,80]];$("tb").innerHTML=N.map((n,i)=>`<tr><td style="color:${COL[i]}">${n}</td><td>${T[0][i].toFixed(1)}</td><td>${T[1][i].toFixed(1)}</td><td>${T[2][i]}%</td><td>${T[3][i]}%</td></tr>`).join("");
+</script>
+<script>document.getElementById("copy").onclick=async e=>{const t=document.getElementById("bib").textContent;try{await navigator.clipboard.writeText(t);e.target.textContent="Copied"}catch{getSelection().selectAllChildren(document.getElementById("bib"));e.target.textContent="Selected, press copy"}setTimeout(()=>e.target.textContent="Copy BibTeX",2000)}</script></body></html>
